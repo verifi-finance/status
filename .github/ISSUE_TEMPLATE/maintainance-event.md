@@ -1,17 +1,16 @@
 ---
 name: Maintenance Event
-about: Schedule a work window
-title: "[Scheduled Maintenance] Site down for Maintenance"
-labels: maintenance
+about: Schedule a work window (Verifi maintainers only)
+title: "[Scheduled Maintenance] "
+labels: ''
 assignees: ''
 
 ---
 
 <!--
-start: 2021-08-24T13:00:00.220Z
-end: 2021-08-24T14:00:00.220Z
-expectedDown: google, hacker-news
+start: 2027-01-15T13:00:00+00:00
+end: 2027-01-15T14:00:00+00:00
+expectedDown: web-app, realtime-api
 -->
 
-**Additional context**
-Who/what/when/where/why is this maintenance happening
+Describe what is changing and what customers will notice.
