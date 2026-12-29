@@ -48,12 +48,8 @@ jobs:
         with:
           ref: ${{ github.head_ref || github.ref_name }}
           token: ${{ steps.app_token.outputs.token || secrets.GH_PAT || github.token }}
-      - name: Update template
-        uses: upptime/uptime-monitor@v1.46.5
-        with:
-          command: "update-template"
-        env:
-          GH_PAT: ${{ steps.app_token.outputs.token || secrets.GH_PAT || github.token }}
+      # No "Update template" step: the built-in GITHUB_TOKEN cannot change workflow files.
+      # Upptime updates are done by pull request.
       - name: Update response time
         uses: upptime/uptime-monitor@v1.46.5
         with:
