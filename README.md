@@ -49,7 +49,7 @@ Upptime closes the issue after the end time.
 
 After the merge, the "Setup CI" workflow checks the new endpoint and rebuilds the page. See the [configuration docs](https://upptime.js.org/docs/configuration) for all options.
 
-Do not edit the files in `.github/workflows`. Upptime generates them from `.upptimerc.yml`.
+Upptime itself, including the files in `.github/workflows`, is updated by a pull request. The automatic template update workflows are disabled.
 
 ## License
 
